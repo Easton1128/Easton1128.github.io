@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://easton1128.github.io/sitemap.xml
